@@ -61,7 +61,7 @@ The following code is about updating the student information, but first, it chec
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code3.PNG)
 
 
-Below is a screenshot of how the google books api for loop was implemented in the "books.component.ts" file.
+Here is how the google books API for loop was implemented in the "books.component.ts" file.
 
 ![booksforloop](https://user-images.githubusercontent.com/46879948/66644840-8b62ee00-ebe7-11e9-9330-f24d9c9a1b50.png)
 
@@ -69,11 +69,9 @@ Below is a screenshot of how the books were displayed in html
 
 ![bookshtml](https://user-images.githubusercontent.com/46879948/66644933-d3821080-ebe7-11e9-865e-c6e83ad7459b.png)
 
-Below is a screenshot of All subcategories html
+ All subcategories HTML is displayed in a screenshot below.
 
 ![alldesignhtml](https://user-images.githubusercontent.com/46879948/66646116-dcc0ac80-ebea-11e9-9e03-b194cd32617a.png)
-
-# Parameters
 
 # Evaluation and Discussion
 
@@ -98,7 +96,7 @@ This lab was aimed to make us apply everything we learned in Module 1 for web de
 - Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-100%
 - The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (15)-20%, Khalid Dhabbah (12)-10%
 - The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
-
+- Use as many widgets as possible was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
 
 
 
