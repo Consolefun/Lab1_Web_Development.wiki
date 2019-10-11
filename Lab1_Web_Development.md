@@ -40,13 +40,22 @@ Subcategories display different images which link to different Html pages which 
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/6.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/7.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/8.PNG)
-![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code1.PNG)
-![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code2.PNG)
-![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code3.PNG)
+
 
 # Implementing
 
-Note: Screenshots do not represent entire code. 
+Note: Screenshots do not represent the entire code. 
+
+This is a function that we write for the signup. We have if condition to prevent errors from occurring. Then We are using create a user with email and password from Firebase to create the database and the collection. Then store the data into the collection.
+
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code1.PNG)
+
+The below code is the HTML code for the calendar.
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code2.PNG)
+
+The following code is about updating the student information, but first, it checks if there is an error. Then it will update the data in the collection.
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code3.PNG)
+
 
 Below is a screenshot of how the google books api for loop was implemented in the "books.component.ts" file.
 
