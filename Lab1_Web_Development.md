@@ -17,8 +17,9 @@ For the search engine to find books, we used Angular CLI to pull data from the f
 For the calendar, it was quite simple. We used a package to retrieve date and time. The user is able to pick the year and day of the month.
 
 For the subcategory pages, we only used html and css styling. The subcategories was linked in the side navigation. Once we are in the "All subcategories" web page, each image is clickable which will take the user to another web page. 
-# Workflow
 
+# Workflow
+The below image display our client and Angular CLI as our front end and NodeJs and Express as our backend frameworks and running server. We used Fire base for user's login and registration and MongoDB as our database for online courses.
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/Capture.PNG)
 
 
