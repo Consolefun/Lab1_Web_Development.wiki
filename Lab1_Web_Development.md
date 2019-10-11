@@ -67,6 +67,19 @@ This lab was aimed to make us apply everything we learned in Module 1 for web de
 
 
 
+# Team Contribution:
+
+- User Account Details (Sign-In, Sign-Up) was done by Khalid Dhabbah (12)-100%
+- Single Student Details was done by Khalid Dhabbah (12)-100%
+- Courses was done by William D Hoang (15)-100%
+- Books was done by Henri V. Ho (40)-100%
+- Calendar was done by William D Hoang (15)-100%
+- Subcategories was done by Henri V. Ho (40)-100%
+- Profile update (setting) was done by Khalid Dhabbah (12)-100%
+- Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-100%
+- The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (20)-20%, Khalid Dhabbah (12)-10%
+- The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
+
 
 
 
