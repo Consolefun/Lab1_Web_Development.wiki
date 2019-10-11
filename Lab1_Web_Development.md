@@ -22,9 +22,12 @@ For the subcategory pages, we only used html and css styling. The subcategories 
 The below image display our client and Angular CLI as our front end and NodeJs and Express as our backend frameworks and running server. We used Fire base for user's login and registration and MongoDB as our database for online courses.
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/Capture.PNG)
 
-
+# Login and Registration
+**Implemented by Khalid using Fire base database to stored and retrieve user's information and also authentications checks.**
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/1.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/2.PNG)
+# Update user's information
+
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/3.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/4.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/5.PNG)
