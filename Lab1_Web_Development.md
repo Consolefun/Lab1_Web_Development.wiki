@@ -19,6 +19,20 @@ For the calendar, it was quite simple. We used a package to retrieve date and ti
 For the subcategory pages, we only used html and css styling. The subcategories was linked in the side navigation. Once we are in the "All subcategories" web page, each image is clickable which will take the user to another web page. 
 # Workflow
 
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/Capture.PNG)
+
+
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/1.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/2.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/3.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/4.3PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/5.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/6.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/7.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/8.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code1.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code2.PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/code3.PNG)
 
 # Implementing
 
