@@ -38,7 +38,11 @@ After user add a course to their account it will be display on their homepage. d
 # Subcategories
 Subcategories display different images which link to different Html pages which have relevant information to the images
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/6.PNG)
+# Calendar
+Display Months/date/year and time so user can set reminders for their classes.
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/7.PNG)
+# Update user's information
+User can update their information and store them in FireBase
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/8.PNG)
 
 
