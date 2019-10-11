@@ -23,14 +23,20 @@ The below image display our client and Angular CLI as our front end and NodeJs a
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/Capture.PNG)
 
 # Login and Registration
-**Implemented by Khalid using Fire base database to stored and retrieve user's information and also authentications checks.**
+Implemented by using Firebase database to stored and retrieve user's information and also authentications checks.
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/1.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/2.PNG)
 # Update user's information
-
+Let user update their information and store user's information in the database
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/3.PNG)
+# Online Courses
+Let users add courses to their own account. Data is pull from MongoDB Database to display on the online course page. Whenever user click add button the course will be add to user's account.
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/4.PNG)
+# Courses add to user's account
+After user add a course to their account it will be display on their homepage. data of the courses from MongoDb is added into user's database and display on the homepage
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/5.PNG)
+# Subcategories
+Subcategories display different images which link to different Html pages which have relevant information to the images
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/6.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/7.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/8.PNG)
@@ -77,7 +83,7 @@ This lab was aimed to make us apply everything we learned in Module 1 for web de
 - Subcategories were done by Henri V. Ho (40)-100%
 - Profile update (setting) was done by Khalid Dhabbah (12)-100%
 - Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-100%
-- The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (20)-20%, Khalid Dhabbah (12)-10%
+- The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (15)-20%, Khalid Dhabbah (12)-10%
 - The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
 
 
