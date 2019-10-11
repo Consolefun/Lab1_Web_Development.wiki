@@ -25,7 +25,7 @@ For the subcategory pages, we only used html and css styling. The subcategories 
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/1.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/2.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/3.PNG)
-![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/4.3PNG)
+![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/4.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/5.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/6.PNG)
 ![image1](https://raw.githubusercontent.com/Consolefun/Lab1_Web_Development/master/Documentation/output/7.PNG)
